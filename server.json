@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.searchapi/mcp",
-  "description": "Give AI assistants access to real-time search data through SearchApi.",
-  "version": "1.0.0",
+  "description": "SearchAPI MCP server for AI assistants. Live web search tools for Google Flights, Hotels, Vacation Rentals, and more via Streamable HTTP.",
+  "version": "1.0.1",
   "websiteUrl": "https://www.searchapi.io/integrations/mcp",
   "repository": {
     "url": "https://github.com/searchapi/searchapi-mcp",
